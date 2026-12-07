@@ -6,12 +6,8 @@ node_modules/
 # Build output
 dist/
 build/
-dist-ssr/
 .next/
 out/
-.output/
-.vinxi/
-.nitro/
 
 # Environment files and secrets
 .env
@@ -19,8 +15,6 @@ out/
 !.env.example
 !.env.sample
 !.env.template
-.dev.vars
-.wrangler/
 
 # Logs
 *.log
