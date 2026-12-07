@@ -1,11 +1,11 @@
 # Changelog
 
-Notable project changes will be documented here.
+## Repository preparation
 
-## Unreleased
-
-- Prepared the public repository structure and project documentation.
+- Added project overview and local development instructions.
 - Added contribution and security guidance.
-- Application source code has not yet been synced to this repository.
+- Added an environment template containing variable names only.
+- Excluded the original .env file from the public-safe source archive.
+- Added ignore rules for local environment files and build output.
 
-The entries above describe repository setup only, not new releases of the live website.
+This section records repository documentation work, not a claim of a new production release.
