@@ -2,7 +2,7 @@
 
 Krea Menu is a campus dining information platform built to make meal information easier for students to find.
 
-**Live website:** https://kreamenu.lovable.app/
+Live website: https://kreamenu.lovable.app/
 
 ## Features
 
@@ -13,45 +13,49 @@ Krea Menu is a campus dining information platform built to make meal information
 - Dish ratings and student feedback
 - Administrative tools for maintaining dining information
 
-Feature availability may change as the live project evolves.
-
 ## Technology
 
-The codebase includes React, TypeScript, Vite, TanStack Start/Router, Tailwind CSS, Supabase, and Drizzle ORM. Firebase messaging packages are also included.
+The supplied source includes React, TypeScript, Vite, TanStack Start, Supabase, Drizzle ORM, Firebase messaging, and Tailwind CSS.
 
-## Getting started
+## Requirements
 
-Requirements: Node.js (current LTS recommended) and Bun (the repository includes bun.lock and bunfig.toml).
+- Node.js (current LTS recommended)
+- Bun (the project includes bun.lock and bunfig.toml)
+
+## Local setup
 
 ```bash
 git clone https://github.com/arbaazkhan224/Krea.git
 cd Krea
 bun install
 cp .env.example .env
+bun run dev
 ```
 
-Fill in the required values in .env using your own development services. Never commit this file.
+Fill .env with your own development credentials. Do not commit this file.
 
-Start the development server with `bun run dev`, build with `bun run build`, and run lint checks with `bun run lint`.
+Other scripts: bun run build, bun run preview, bun run lint, bun run format.
 
 ## Environment variables
 
-See [.env.example](.env.example) for variable names. Values are intentionally blank. Obtain credentials from the relevant service dashboards and keep them in your local .env file or deployment secret manager.
+.env.example lists variable names only and contains no credentials. Never expose Supabase service-role credentials, database passwords, Telegram bot tokens, Firebase service-account private keys, or other server-side secrets in client-side code. Use separate development services and credentials. Review database migrations before applying them to production.
 
-Treat server-side credentials as secrets. Never expose Supabase service-role keys, database passwords, Telegram bot tokens, Firebase service-account credentials, or signing secrets in browser code.
+## Repository structure
 
-## Database
-
-Database schema and migration files are included in the repository. Review migrations before applying them to any database and use a separate development project for local testing.
+- src/ - application routes, components, and integrations
+- public/ - static assets and web app metadata
+- drizzle/ - Drizzle schema and migration history
+- supabase/ - Supabase database migrations
+- docs/ - project documentation
 
 ## Contributing
 
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request.
+See CONTRIBUTING.md before opening a pull request. Remove personal information and secrets from screenshots, logs, and issue reports.
 
 ## Security
 
-Please read [SECURITY.md](SECURITY.md). Do not publish credentials, private student data, or production configuration.
+See SECURITY.md. If a credential has ever been committed publicly, revoke or rotate it. Removing it from the latest version does not remove it from Git history.
 
 ## License
 
-See [LICENSE](LICENSE). Third-party dependencies and assets remain subject to their respective licenses.
+See LICENSE. Confirm that you have the rights to distribute the application code and included assets under this license before publishing.
