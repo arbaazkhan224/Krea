@@ -1,32 +1,24 @@
 # Architecture Notes
 
-## Current scope
+## Application overview
 
-Krea Menu is a campus dining information platform. Its documented user-facing capabilities include:
+Krea Menu is a campus dining information application. The codebase includes React and TypeScript, Vite tooling, TanStack Start/Router, Supabase integration, Drizzle schema and migrations, and Firebase messaging packages.
 
-- Viewing daily and weekly menus
-- Checking meal schedules
-- Searching menus and filtering vegetarian/non-vegetarian items
-- Receiving Telegram meal reminders
-- Providing dish ratings and feedback
+## Main areas
 
-## Implementation details to verify
+- src/: application routes, components, integrations, and shared logic
+- public/: static assets and web app metadata
+- drizzle/ and supabase/: database schema and migrations
+- .lovable/: Lovable project metadata and planning material
 
-The source code is not yet present in this repository, so the following details are intentionally left unconfirmed:
+## Configuration
 
-- Frontend framework and build tooling
-- Backend and database services
-- Authentication and authorization model
-- Menu data source and update workflow
-- Telegram bot hosting and webhook configuration
-- Deployment and environment configuration
+Environment variable names are documented in [`.env.example`](../.env.example). Keep actual values in a local .env file or deployment secret store.
 
-These sections should be completed from the actual source and deployment configuration before contributors rely on them.
+## Security principles
 
-## Security and privacy principles
-
-- Keep secrets in environment variables or a dedicated secret manager.
-- Do not commit production credentials or bot tokens.
-- Collect only the information needed for the product.
-- Avoid exposing private student feedback or personal information.
-- Restrict administrative operations to authorized maintainers.
+- Never expose server-side keys to browser code.
+- Treat Supabase service-role credentials and Telegram bot tokens as server-only secrets.
+- Keep authorization checks on the server and enforce database access policies.
+- Avoid collecting or logging unnecessary personal information.
+- Review migrations before applying them to production.
