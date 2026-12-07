@@ -1,35 +1,33 @@
-# Contributing to Krea Menu
+# Contributing
 
-Thank you for your interest in improving Krea Menu.
+Thank you for considering a contribution to Krea Menu.
 
-## Ways to contribute
+## Before contributing
 
-- Report a reproducible bug
-- Suggest an improvement to the student experience
-- Improve documentation
-- Submit a code change once the application source is available in this repository
+1. Check existing issues and pull requests.
+2. For substantial changes, open an issue first to discuss the approach.
+3. Keep changes focused and explain the user problem they solve.
 
-## Before opening an issue
+## Development
 
-1. Check whether a similar issue already exists.
-2. Use a clear, descriptive title.
-3. Explain what you expected and what happened.
-4. Include reproduction steps and screenshots where useful.
-5. Remove personal information from screenshots and logs.
+Requirements: Node.js and Bun.
 
-## Pull request guidelines
+```bash
+bun install
+cp .env.example .env
+bun run dev
+```
 
-1. Keep each pull request focused on one change.
-2. Explain the problem and the proposed solution.
-3. Include screenshots for visible interface changes.
-4. Update documentation when behaviour or setup instructions change.
-5. Do not include credentials, API keys, bot tokens, private data, or generated secrets.
-6. Test the change and report what you tested.
+Configure local environment variables using your own development credentials. Never commit .env.
 
-## Development setup
+## Pull requests
 
-The application source code and verified setup instructions have not yet been added to this repository. Please do not guess the framework or installation commands. This section will be updated when the source is synced.
+- Describe the change and its motivation.
+- Include steps to test it.
+- Add screenshots for user-interface changes where useful.
+- Update documentation and migrations when needed.
+- Do not include secrets, personal data, generated build output, or unrelated formatting changes.
 
 ## Code of conduct
 
-Be respectful, constructive, and considerate. Harassment, discrimination, personal attacks, and abusive behaviour are not acceptable.
+Be respectful and constructive. Harassment, discrimination, and personal attacks are not acceptable.
