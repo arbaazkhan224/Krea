@@ -2,25 +2,16 @@
 
 ## Reporting a vulnerability
 
-Please do not report security vulnerabilities in public issues.
+Please do not disclose security vulnerabilities in public issues. Contact the repository maintainer privately through the contact details on the GitHub profile. Include a description, reproduction steps, impact, and supporting evidence with sensitive data removed.
 
-Until a private security contact is configured for this project, contact the maintainer through the contact details on the GitHub profile and include:
+## Secrets and private data
 
-- A clear description of the issue
-- Steps to reproduce it
-- The potential impact
-- Any relevant logs or screenshots with sensitive data removed
-
-Please allow reasonable time for investigation and remediation before publicly disclosing a vulnerability.
-
-## Sensitive information
-
-Never commit or publish:
-
-- API keys, access tokens, or passwords
+Never commit:
+- .env or other environment files containing values
+- Supabase service-role keys or database passwords
 - Telegram bot tokens
-- Database credentials or private service keys
-- Production environment files
-- Personal, private, or identifiable student information
+- Firebase service-account JSON or private keys
+- API tokens, passwords, or signing secrets
+- Private student or user information
 
-If a secret is accidentally committed, revoke or rotate it immediately. Removing it from the latest commit alone does not make a leaked secret safe.
+If a credential has been exposed, revoke or rotate it immediately. Deleting it from the latest commit does not remove it from Git history or make it safe again.
