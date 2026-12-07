@@ -4,7 +4,7 @@ Krea Menu is a campus dining information platform built to make meal information
 
 **Live website:** https://kreamenu.lovable.app/
 
-## What it does
+## Features
 
 - Daily and weekly dining menus
 - Meal schedules for breakfast, lunch, snacks, and dinner
@@ -13,17 +13,15 @@ Krea Menu is a campus dining information platform built to make meal information
 - Dish ratings and student feedback
 - Administrative tools for maintaining dining information
 
-Feature availability and implementation details should be verified against the current deployed application.
+Feature availability may change as the live project evolves.
 
 ## Technology
 
-The application source uses **TanStack Start, React, TypeScript, Vite, Tailwind CSS, Supabase, and Drizzle ORM**, alongside Firebase messaging and other supporting libraries.
+The codebase includes React, TypeScript, Vite, TanStack Start/Router, Tailwind CSS, Supabase, and Drizzle ORM. Firebase messaging packages are also included.
 
 ## Getting started
 
-Requirements:
-- Node.js (use a current LTS release)
-- Bun (the repository includes `bun.lock` and `bunfig.toml`)
+Requirements: Node.js (current LTS recommended) and Bun (the repository includes bun.lock and bunfig.toml).
 
 ```bash
 git clone https://github.com/arbaazkhan224/Krea.git
@@ -32,39 +30,23 @@ bun install
 cp .env.example .env
 ```
 
-Fill in the required environment values in `.env` using your own development services. Do not share or commit this file.
+Fill in the required values in .env using your own development services. Never commit this file.
 
-Start the development server:
-
-```bash
-bun run dev
-```
-
-Build the application:
-
-```bash
-bun run build
-```
-
-Run lint checks:
-
-```bash
-bun run lint
-```
+Start the development server with `bun run dev`, build with `bun run build`, and run lint checks with `bun run lint`.
 
 ## Environment variables
 
-See [`.env.example`](.env.example) for the variable names used by the project. Values are intentionally blank. Obtain credentials from the relevant service dashboards and keep them local or in your deployment platform's secret manager.
+See [.env.example](.env.example) for variable names. Values are intentionally blank. Obtain credentials from the relevant service dashboards and keep them in your local .env file or deployment secret manager.
 
-Never expose Supabase service-role keys, database passwords, Telegram bot tokens, Firebase service-account credentials, or other server-side secrets in client-side code.
+Treat server-side credentials as secrets. Never expose Supabase service-role keys, database passwords, Telegram bot tokens, Firebase service-account credentials, or signing secrets in browser code.
 
 ## Database
 
-Database schema and migration files are included in the repository. Review the migration history before applying changes to any database. Use a separate development project for local testing.
+Database schema and migration files are included in the repository. Review migrations before applying them to any database and use a separate development project for local testing.
 
 ## Contributing
 
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. Bug reports and feature suggestions can be submitted through GitHub Issues.
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request.
 
 ## Security
 
